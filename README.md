@@ -1,24 +1,82 @@
 
-<!--
-**Lo# 💫 About Me:
-# 💫 About Me<br><br>## 👋 Hi, I'm Lokesh Gali<br><br>🎓 **Computer Science Engineering Graduate** | 📊 **Aspiring Data Analyst** | 📈 **Business Intelligence Enthusiast**<br><br>I'm passionate about transforming **raw data into actionable insights** that help businesses make smarter decisions. I enjoy analyzing complex datasets, building interactive dashboards, and creating data-driven solutions that solve real-world problems.<br><br>My current focus is mastering **SQL, Python, Excel, Power BI, Tableau, Statistics, and Business Analytics** while building an industry-ready portfolio filled with practical analytics projects.<br><br>---<br><br>## 🚀 What I'm Working On<br><br>* 📊 Building end-to-end Data Analytics projects<br>* 📈 Creating interactive dashboards in Power BI & Tableau<br>* 🗄️ Writing advanced SQL queries for business reporting<br>* 🐍 Automating data analysis using Python<br>* 📚 Learning Statistics, KPIs, A/B Testing & Business Intelligence<br>* 🌐 Publishing professional case studies on GitHub<br><br>---<br><br>## 🛠️ Skills<br><br>### Languages<br><br>* Python<br>* SQL<br><br>### Data Analysis<br><br>* Pandas<br>* NumPy<br>* Excel<br>* Statistics<br><br>### Data Visualization<br><br>* Power BI<br>* Tableau<br>* Matplotlib<br><br>### Databases<br><br>* MySQL<br><br>### Tools<br><br>* Git<br>* GitHub<br>* VS Code<br>* Jupyter Notebook<br><br>---<br><br>## 🌱 Currently Learning<br><br>* Advanced SQL<br>* Power BI<br>* Tableau<br>* Business Intelligence<br>* Data Storytelling<br>* Machine Learning for Analytics<br><br>---<br><br>## 📂 Featured Projects<br><br>* 📊 Sales Performance Dashboard<br>* 📈 Customer Churn Analysis<br>* 🛒 Retail Analytics Dashboard<br>* 💰 Financial KPI Dashboard<br>* 📦 Supply Chain Analytics<br>* 📱 Marketing Campaign Analysis<br><br>---<br><br>## 🏆 Certifications *(In Progress)*<br><br>* Google Data Analytics Professional Certificate<br>* Microsoft Power BI Data Analyst<br>* SQL for Data Analytics<br>* Python for Data Analysis<br><br>---<br><br>## 💼 Virtual Experience Programs<br><br>* Deloitte Data Analytics<br>* Tata Data Visualization (in progress)<br>* Accenture Data Analytics & Visualization (in progress)<br>* PwC Power BI Virtual Experience (in progress)<br>* KPMG Data Analytics Consulting<br><br>---<br><br>## 🎯 Career Objective<br><br>I'm actively looking for **Data Analyst**, **Business Analyst**, **BI Analyst**, and **Reporting Analyst** opportunities where I can leverage analytical thinking, business understanding, and technical skills to solve real-world business problems.<br><br>---<br><br>## 💡 Interests<br><br>* Data Analytics<br>* Business Intelligence<br>* Dashboard Design<br>* Data Visualization<br>* SQL Optimization<br>* Python Automation<br>* Business Strategy<br>* Machine Learning<br><br>---<br><br>## 📫 Let's Connect<br><br>* 💼 LinkedIn: https://linkedin.com/in/lokeshgali<br>* 📧 Email: [galilokesh07@gmail.com](mailto:galilokesh07@gmail.com)<br><br>---<br><br>> **"Turning data into insights, insights into decisions, and decisions into impact."** 🚀<br>
+# 💫 About Me<br><br> 👋 Hi, I'm Lokesh Gali<br><br>🎓 **Computer Science Engineering Graduate** | 📊 **Aspiring Data Analyst** | 📈 **Business Intelligence Enthusiast**<br><br>I'm passionate about transforming **raw data into actionable insights** that help businesses make smarter decisions. I enjoy analyzing complex datasets, building interactive dashboards, and creating data-driven solutions that solve real-world problems.<br><br>My current focus is mastering **SQL, Python, Excel, Power BI, Tableau, Statistics, and Business Analytics** while building an industry-ready portfolio filled with practical analytics projects.<br><br>---<br><br>## 🚀 What I'm Working On<br><br>* 📊 Building end-to-end Data Analytics projects<br>* 📈 Creating interactive dashboards in Power BI & Tableau<br>* 🗄️ Writing advanced SQL queries for business reporting<br>* 🐍 Automating data analysis using Python<br>* 📚 Learning Statistics, KPIs, A/B Testing & Business Intelligence<br>* 🌐 Publishing professional case studies on GitHub<br><br>---<br><br>## 🛠️ Skills<br><br>### Languages<br><br>* Python<br>* SQL<br><br>### Data Analysis<br><br>* Pandas<br>* NumPy<br>* Excel<br>* Statistics<br><br>### Data Visualization<br><br>* Power BI<br>* Tableau<br>* Matplotlib<br><br>### Databases<br><br>* MySQL<br><br>### Tools<br><br>* Git<br>* GitHub<br>* VS Code<br>* Jupyter Notebook<br><br>---<br><br>## 🌱 Currently Learning<br><br>* Advanced SQL<br>* Power BI<br>* Tableau<br>* Business Intelligence<br>* Data Storytelling<br>* Machine Learning for Analytics<br><br>---<br><br>## 📂 Featured Projects<br><br>* 📊 Sales Performance Dashboard<br>* 📈 Customer Churn Analysis<br>* 🛒 Retail Analytics Dashboard<br>* 💰 Financial KPI Dashboard<br>* 📦 Supply Chain Analytics<br>* 📱 Marketing Campaign Analysis<br><br>---<br><br>## 🏆 Certifications *(In Progress)*<br><br>* Google Data Analytics Professional Certificate<br>* Microsoft Power BI Data Analyst<br>* SQL for Data Analytics<br>* Python for Data Analysis<br><br>---<br><br>## 💼 Virtual Experience Programs<br><br>* Deloitte Data Analytics<br>* Tata Data Visualization (in progress)<br>* Accenture Data Analytics & Visualization (in progress)<br>* PwC Power BI Virtual Experience (in progress)<br>* KPMG Data Analytics Consulting<br><br>---<br><br>## 🎯 Career Objective<br><br>I'm actively looking for **Data Analyst**, **Business Analyst**, **BI Analyst**, and **Reporting Analyst** opportunities where I can leverage analytical thinking, business understanding, and technical skills to solve real-world business problems.<br><br>---<br><br>## 💡 Interests<br><br>* Data Analytics<br>* Business Intelligence<br>* Dashboard Design<br>* Data Visualization<br>* SQL Optimization<br>* Python Automation<br>* Business Strategy<br>* Machine Learning<br><br>---<br><br>## 📫 Let's Connect<br><br>* 💼 LinkedIn: https://linkedin.com/in/lokeshgali<br>* 📧 Email: [galilokesh07@gmail.com](mailto:galilokesh07@gmail.com)<br><br>---<br><br>> **"Turning data into insights, insights into decisions, and decisions into impact."** 🚀<br>
 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/lokeshgali ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:galilokesh07@gmail.com) 
 
 # 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Lokeshgali07&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Lokeshgali07&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lokeshgali07&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 📊 Data Analytics & Business Intelligence
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
+
+### 🐍 Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+
+---
+
+### 📚 Python Libraries
+
+![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+---
+
+### 🗄️ Databases & Data Warehousing
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+---
+
+### 🛠️ Analytics & Development Tools
+
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+### ☁️ Cloud Platforms
+
+![Microsoft Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+
+---
+
+### 🌐 Web Technologies
+
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+---
+
+### 🎨 Design & Productivity
+
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+
 [![](https://komarev.com/ghpvc/?username=Lokeshgali07&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->keshgali07/Lokeshgali07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
